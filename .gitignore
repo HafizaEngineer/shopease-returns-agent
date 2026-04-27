@@ -1,0 +1,46 @@
+# Environment & secrets — NEVER commit
+.env
+*.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test & coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build & packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uvicorn / FastAPI logs
+*.log
+
+# Temporary audio files (voice_test.py)
+*.mp3
+*.wav
+*.webm
